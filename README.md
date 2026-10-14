@@ -1,5 +1,7 @@
 # Space Attack
 
+[Live demo](https://space-attack-two.vercel.app/)
+
 A keyboard arcade game built with TypeScript, Vite and PixiJS. The entire visible interface, including scores, fuel, ships and screen controls, is rendered in the game canvas.
 
 ![Space Attack gameplay screenshot](public/space-attak-screenshot.png)
